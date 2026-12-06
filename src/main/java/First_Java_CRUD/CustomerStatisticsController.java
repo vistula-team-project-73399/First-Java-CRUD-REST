@@ -23,4 +23,5 @@ public class CustomerStatisticsController {
                 "contributorStudentId", "73687"
         );
     }
+    
 }
